@@ -46,7 +46,7 @@ curl -u bob:CorrectHorseBatteryStaple \
   -F 'workspace=/workspace' \
   http://172.17.0.1/deploy
 ```
-The server returned a 500 Internal Server Error. This occurred because the Docker daemon attempted to decompress the archive, executed our malicious xz binary from inside the container, and ran it as host root. The payload successfully broke the chroot jail and connected back to our listener.
+The payload successfully broke the chroot jail and connected back to our listener.
 
 ### Step 4: Retrieve the Root Flag
 Our listener caught the reverse shell, granting us root access on the host:
