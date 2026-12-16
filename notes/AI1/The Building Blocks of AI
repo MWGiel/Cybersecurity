@@ -1,0 +1,6 @@
+- Artificial Intelligence is the overarching field concerned with enabling machines to mimic human intelligence and reasoning.
+- Machine Learning is a subfield of AI in which models learn from data to make predictions, following a structured lifecycle from data collection through to deployment and monitoring.
+- ML algorithms fall into four categories: supervised, unsupervised, semi-supervised, and reinforcement learning, each suited to different types of problems and data.
+- Neural networks replicate the structure of the human brain using layers of weighted nodes, enabling models to extract increasingly complex features from raw input data.
+- Deep Learning extends this further, removing the need for labelled data entirely and enabling self-learning at scale through neural networks with more than three layers.
+- Large Language Models are the product of all of the above. Built on transformer neural networks and trained on vast datasets, they predict the next word in a sequence to generate human-like text, shaped into useful tools through RLHF.
