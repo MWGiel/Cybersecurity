@@ -1,0 +1,8 @@
+- Artificial Intelligence is the overarching field concerned with enabling machines to simulate human intelligence, with roots going back to the 1950s.
+- Machine Learning is a subfield of AI in which models learn from data through a structured lifecycle, using algorithms that fall into four categories: supervised, unsupervised, semi-supervised, and reinforcement learning.
+- Neural networks replicate the structure of the human brain through layers of weighted nodes, enabling increasingly complex feature extraction. Networks with more than three layers qualify as Deep Learning.
+- Large Language Models are built on transformer neural networks, trained on vast datasets through pre-training and refined through RLHF, predicting the next word in a sequence to generate human-like text.
+- AI introduces a new category of model-specific vulnerabilities including prompt injection, data poisoning, model theft, privacy leakage, and model drift, mapped by the MITRE ATLAS framework.
+- Attackers are using AI to enhance existing techniques, making malware generation, deepfakes, and phishing faster, cheaper, and harder to detect.
+- Defenders can use AI to enhance analysis, prediction, summarisation, and investigation, with IBM data showing AI-assisted teams contain breaches 108 days faster and save an average of $2.2 million per incident.
+- AI adoption needs to be done securely from day one, with proper access controls, training data governance, adherence to standards like ISO/IEC 27090, and ongoing model monitoring.
