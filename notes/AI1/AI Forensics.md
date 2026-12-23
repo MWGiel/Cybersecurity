@@ -1,0 +1,4 @@
+- How AI/ML enhances DFIR tasks like anomaly detection, phishing analysis, and timeline reconstruction
+- The strengths and limitations of models used in forensics (e.g. probabilistic behaviour, precision-recall trade-offs)
+- The legal and ethical challenges AI introduces, including explainability, chain of custody, and fairness
+- A hands-on case investigation where you worked alongside an AI assistant powered by scikit-learn to uncover a targeted breach at RobbCo
